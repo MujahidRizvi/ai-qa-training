@@ -10,7 +10,7 @@ Count: 11
 
 Locator counts before: 11.
 
-Locator counts after: Counts from your refactored code.
+Locator counts after: 11.
 
 Things AI got wrong: None.
 
